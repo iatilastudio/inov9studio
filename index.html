@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Inov9Studio — Agencia de desenvolvimento web, automacoes e IA. Transformamos ideias em experiencias digitais.">
+  <meta property="og:title" content="Inov9Studio | Desenvolvimento Web, Automacoes e IA">
+  <meta property="og:description" content="Inov9Studio — Agencia de desenvolvimento web, automacoes e IA. Transformamos ideias em experiencias digitais.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-image.svg">
+  <title>Inov9Studio | Desenvolvimento Web, Automacoes e IA</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050816'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' font-size='30' font-family='Inter,Arial,sans-serif' font-weight='700' fill='%236C63FF'%3EI9%3C/text%3E%3C/svg%3E">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: #050816; color: #f0f0f0; font-family: "Inter", sans-serif; }
+    .site-header { position: sticky; top: 0; z-index: 1000; }
+    .hero { min-height: 68vh; display: flex; align-items: center; }
+  </style>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <nav class="navbar" aria-label="Navegacao principal">
+      <a href="#topo" class="logo" aria-label="Inov9Studio - Inicio">
+        <span class="logo-gradient">Inov9</span><span class="logo-white">Studio</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul id="menu-principal" class="nav-links">
+        <li><a href="#servicos">Servicos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="#contato" class="btn btn-nav-cta">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+      <div class="container hero-content hero-animate">
+        <p class="eyebrow">Agencia Digital</p>
+        <h1>Transformamos ideias em experiencias digitais</h1>
+        <p
+          class="hero-subtitle"
+          id="hero-typing"
+          data-text="Desenvolvimento web, automacoes inteligentes e solucoes com IA para negocios que querem crescer."
+        >
+          Desenvolvimento web, automacoes inteligentes e solucoes com IA para negocios que querem crescer.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary">Ver Projetos</a>
+          <a href="#sobre" class="btn btn-secondary">Saiba Mais</a>
+        </div>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <h2 class="section-title reveal-up">O que fazemos</h2>
+        <p class="section-description reveal-up">
+          Solucoes completas para transformar seu negocio
+        </p>
+        <div class="grid grid-3 services-grid stagger-group">
+          <article class="card service-card reveal-up stagger-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.7"></rect>
+                <path d="M8.5 21H15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+                <path d="M10 9L8 11L10 13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M14 9L16 11L14 13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </div>
+            <h3>Desenvolvimento Web</h3>
+            <p>Sites e aplicacoes modernas, rapidas e escalaveis. Do design ao deploy.</p>
+            <ul class="service-tags" aria-label="Tecnologias de desenvolvimento web">
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Performance</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal-up stagger-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="3.1" stroke="currentColor" stroke-width="1.7"></circle>
+                <path d="M12 3.5V6.2M12 17.8V20.5M3.5 12H6.2M17.8 12H20.5M5.9 5.9L7.8 7.8M16.2 16.2L18.1 18.1M18.1 5.9L16.2 7.8M7.8 16.2L5.9 18.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+                <path d="M9 12.8C10.4 13.8 12 14.2 13.8 14.1C15.6 14 17 13.2 18.1 11.9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <h3>Automacoes Inteligentes</h3>
+            <p>Automatize processos repetitivos e ganhe escala. Integracoes, bots e fluxos.</p>
+            <ul class="service-tags" aria-label="Tecnologias de automacao">
+              <li>N8N</li>
+              <li>Zapier</li>
+              <li>APIs</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal-up stagger-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M8.1 8.3C8.1 5.9 9.9 4 12 4C14.1 4 15.9 5.9 15.9 8.3C15.9 9.5 15.3 10.8 14.5 11.7C13.8 12.4 13.2 13.3 13.2 14.2V14.8H10.8V14.2C10.8 13.3 10.2 12.4 9.5 11.7C8.7 10.8 8.1 9.5 8.1 8.3Z" stroke="currentColor" stroke-width="1.7"></path>
+                <path d="M10 18H14M10.5 20.5H13.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+                <circle cx="8" cy="11" r="1" fill="currentColor"></circle>
+                <circle cx="16" cy="11" r="1" fill="currentColor"></circle>
+              </svg>
+            </div>
+            <h3>Solucoes com IA</h3>
+            <p>Chatbots, analise de dados e funcionalidades com IA integradas ao seu negocio.</p>
+            <ul class="service-tags" aria-label="Tecnologias de inteligencia artificial">
+              <li>GPT</li>
+              <li>RAG</li>
+              <li>Agentes</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section section-muted about-section">
+      <div class="container about-grid">
+        <div class="about-copy reveal-up">
+          <p class="about-tag">Sobre nos</p>
+          <h2 class="section-title">Uma agencia que pensa no futuro</h2>
+          <p>
+            A Inov9Studio nasceu para ajudar empresas a crescerem com tecnologia de ponta. Combinamos design,
+            codigo e inteligencia artificial para entregar resultados reais.
+          </p>
+          <ul class="about-list" aria-label="Diferenciais da Inov9Studio">
+            <li>Foco em resultados mensuraveis</li>
+            <li>Tecnologia de ponta acessivel</li>
+            <li>Suporte proximo e agil</li>
+          </ul>
+        </div>
+        <div class="stats reveal-up" aria-label="Indicadores da agencia">
+          <div class="stat-item">
+            <strong><span class="count-up" data-target="50" data-suffix="+">0+</span></strong>
+            <span>Projetos entregues</span>
+          </div>
+          <div class="stat-item">
+            <strong><span class="count-up" data-target="100" data-suffix="%">0%</span></strong>
+            <span>Clientes satisfeitos</span>
+          </div>
+          <div class="stat-item">
+            <strong><span class="count-up" data-target="3" data-suffix="x">0x</span></strong>
+            <span>Mais velocidade media</span>
+          </div>
+          <div class="stat-item">
+            <strong><span class="count-up" data-target="24" data-suffix="h">0h</span></strong>
+            <span>Suporte dedicado</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2 class="section-title reveal-up">Projetos que entregamos</h2>
+        <p class="section-description reveal-up">
+          Cases com foco em performance, automacao e inovacao aplicada ao negocio.
+        </p>
+        <div class="portfolio-filters reveal-up" role="group" aria-label="Filtros de categoria">
+          <button class="filter-btn is-active" type="button" data-filter="all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="web">Web</button>
+          <button class="filter-btn" type="button" data-filter="automacao">Automacao</button>
+          <button class="filter-btn" type="button" data-filter="ia">IA</button>
+        </div>
+        <div class="grid grid-3 portfolio-grid">
+          <article class="case-card project-card reveal-up" data-category="web">
+            <div class="project-image project-image-web">
+              <img
+                class="project-thumb"
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236C63FF'/%3E%3Cstop offset='100%25' stop-color='%2300D4FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g)'/%3E%3C/svg%3E"
+                alt="Placeholder visual do projeto Dashboard Analytics"
+                loading="lazy"
+              >
+              <span class="project-tag">Web App</span>
+              <div class="project-overlay">
+                <a href="#contato" class="project-link" aria-label="Ver projeto Dashboard Analytics">
+                  Ver projeto
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <h3>Dashboard Analytics</h3>
+            <p>Painel de dados em tempo real para decisao estrategica e monitoramento de KPIs.</p>
+          </article>
+          <article class="case-card project-card reveal-up" data-category="automacao">
+            <div class="project-image project-image-automation">
+              <img
+                class="project-thumb"
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300D4FF'/%3E%3Cstop offset='100%25' stop-color='%23FF6584'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g)'/%3E%3C/svg%3E"
+                alt="Placeholder visual do projeto Bot de Vendas"
+                loading="lazy"
+              >
+              <span class="project-tag">Automacao</span>
+              <div class="project-overlay">
+                <a href="#contato" class="project-link" aria-label="Ver projeto Bot de Vendas">
+                  Ver projeto
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <h3>Bot de Vendas</h3>
+            <p>Fluxo automatizado para atendimento, qualificacao de leads e follow-up comercial.</p>
+          </article>
+          <article class="case-card project-card reveal-up" data-category="ia">
+            <div class="project-image project-image-ai">
+              <img
+                class="project-thumb"
+                src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FF6584'/%3E%3Cstop offset='100%25' stop-color='%236C63FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='500' fill='url(%23g)'/%3E%3C/svg%3E"
+                alt="Placeholder visual do projeto Site E-commerce"
+                loading="lazy"
+              >
+              <span class="project-tag">IA</span>
+              <div class="project-overlay">
+                <a href="#contato" class="project-link" aria-label="Ver projeto Site E-commerce">
+                  Ver projeto
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+            <h3>Site E-commerce</h3>
+            <p>E-commerce com recomendacoes inteligentes e experiencia de compra orientada por IA.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+      <div class="container contact-layout">
+        <div class="contact-intro reveal-up">
+          <h2 class="section-title">Pronto para inovar?</h2>
+          <p class="contact-subtitle">Vamos conversar sobre o seu proximo projeto</p>
+
+          <div class="contact-links" aria-label="Canais de contato">
+            <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">◉</span> WhatsApp
+            </a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">◉</span> Instagram
+            </a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">
+              <span aria-hidden="true">◉</span> LinkedIn
+            </a>
+            <a href="mailto:contato@inov9studio.com">
+              <span aria-hidden="true">◉</span> E-mail
+            </a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form reveal-up" novalidate>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome" required>
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="seu@email.com" required>
+
+          <label for="whatsapp">WhatsApp</label>
+          <input id="whatsapp" name="whatsapp" type="tel" placeholder="(00) 00000-0000">
+
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte sobre seu projeto..." required></textarea>
+
+          <p id="contact-form-status" class="form-status" role="status" aria-live="polite"></p>
+
+          <button class="btn btn-primary ripple-btn" type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Inov9Studio. Todos os direitos reservados.</p>
+      <div class="footer-links" aria-label="Redes sociais">
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:contato@inov9studio.com">E-mail</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

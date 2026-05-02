@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Inov9Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#1a1040"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6C63FF"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="160" r="240" fill="#6C63FF" opacity="0.15"/>
+  <circle cx="220" cy="540" r="260" fill="#00D4FF" opacity="0.15"/>
+  <text x="120" y="290" fill="url(#brand)" font-family="Inter, Arial, sans-serif" font-size="110" font-weight="700">Inov9Studio</text>
+  <text x="120" y="370" fill="#F0F0F0" font-family="Inter, Arial, sans-serif" font-size="36">
+    Desenvolvimento web, automacoes e IA.
+  </text>
+</svg>
